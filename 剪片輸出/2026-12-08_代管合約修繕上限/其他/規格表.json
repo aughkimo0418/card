@@ -1,7 +1,7 @@
 {
  "name": "代管合約修繕上限",
  "src_dir": "/tmp/claude-0/s/492288355822/scratchpad/job",
- "out_dir": "/tmp/claude-0/s/492288355822/scratchpad/job/out2",
+ "out_dir": "/tmp/claude-0/s/492288355822/scratchpad/job/out3",
  "w": 1080,
  "h": 1920,
  "fps": 30,
@@ -51,7 +51,7 @@
    "sounds": [
     {
      "sound": "cash_register/open",
-     "at": 2.7,
+     "at": 2.0,
      "vol": 0.6
     }
    ]

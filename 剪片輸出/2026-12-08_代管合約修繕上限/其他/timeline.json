@@ -1,11 +1,11 @@
 {
  "name": "代管合約修繕上限",
- "total": 38.5,
+ "total": 29.9,
  "segments": [
   {
    "n": 1,
    "start": 0.0,
-   "end": 7.0,
+   "end": 4.5,
    "section": "钩子",
    "type": "anim",
    "src": "anim1.mp4",
@@ -16,8 +16,8 @@
   },
   {
    "n": 2,
-   "start": 7.0,
-   "end": 13.0,
+   "start": 4.5,
+   "end": 9.3,
    "section": "展开",
    "type": "anim",
    "src": "anim2.mp4",
@@ -28,8 +28,8 @@
   },
   {
    "n": 3,
-   "start": 13.0,
-   "end": 19.0,
+   "start": 9.3,
+   "end": 14.1,
    "section": "展开",
    "type": "anim",
    "src": "anim3.mp4",
@@ -40,8 +40,8 @@
   },
   {
    "n": 4,
-   "start": 19.0,
-   "end": 27.0,
+   "start": 14.1,
+   "end": 19.9,
    "section": "高潮",
    "type": "anim",
    "src": "anim4.mp4",
@@ -52,8 +52,8 @@
   },
   {
    "n": 5,
-   "start": 27.0,
-   "end": 33.0,
+   "start": 19.9,
+   "end": 24.4,
    "section": "高潮",
    "type": "anim",
    "src": "anim5.mp4",
@@ -64,8 +64,8 @@
   },
   {
    "n": 6,
-   "start": 33.0,
-   "end": 38.5,
+   "start": 24.4,
+   "end": 29.9,
    "section": "行动呼吁",
    "type": "anim",
    "src": "anim6.mp4",
