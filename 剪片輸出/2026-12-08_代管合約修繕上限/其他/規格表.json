@@ -1,0 +1,84 @@
+{
+ "name": "代管合约修缮上限",
+ "src_dir": "/tmp/claude-0/s/492288355822/scratchpad/job",
+ "out_dir": "/tmp/claude-0/s/492288355822/scratchpad/job/out",
+ "w": 1080,
+ "h": 1920,
+ "fps": 30,
+ "grade": "none",
+ "music": {
+  "file": "/tmp/claude-0/s/492288355822/scratchpad/job/score.wav",
+  "volume": 1.0,
+  "start": 0,
+  "beat_snap": false
+ },
+ "sfx": true,
+ "sfx_set": {
+  "transition": "whoosh/airy",
+  "punch": "slam/title"
+ },
+ "punch": false,
+ "track": false,
+ "burn_subs": false,
+ "dynamic_subs": false,
+ "topic": "房屋介绍",
+ "reserve_bottom": 0.15,
+ "logo": null,
+ "segments": [
+  {
+   "type": "anim",
+   "src": "/tmp/claude-0/s/492288355822/scratchpad/job/anim1.mp4",
+   "audio": 0,
+   "section": "钩子",
+   "sub": "房子交给代管最容易漏掉的是这一条",
+   "title": "代管合约必看"
+  },
+  {
+   "type": "anim",
+   "src": "/tmp/claude-0/s/492288355822/scratchpad/job/anim2.mp4",
+   "audio": 0,
+   "section": "展开",
+   "sub": "房客报修代管直接叫师傅来修",
+   "title": "代管合约必看"
+  },
+  {
+   "type": "anim",
+   "src": "/tmp/claude-0/s/492288355822/scratchpad/job/anim3.mp4",
+   "audio": 0,
+   "section": "展开",
+   "sub": "月底一看帐单三万八你事前完全不知道",
+   "title": "代管合约必看",
+   "sounds": [
+    {
+     "sound": "cash_register/open",
+     "at": 2.7,
+     "vol": 0.6
+    }
+   ]
+  },
+  {
+   "type": "anim",
+   "src": "/tmp/claude-0/s/492288355822/scratchpad/job/anim4.mp4",
+   "audio": 0,
+   "section": "高潮",
+   "sub": "合约要写清楚五千元以下代管直接修超过要先问房东",
+   "title": "修缮金额上限"
+  },
+  {
+   "type": "anim",
+   "src": "/tmp/claude-0/s/492288355822/scratchpad/job/anim5.mp4",
+   "audio": 0,
+   "section": "高潮",
+   "sub": "超过上限附上报价和照片你同意才动工",
+   "title": "修缮金额上限"
+  },
+  {
+   "type": "anim",
+   "src": "/tmp/claude-0/s/492288355822/scratchpad/job/anim6.mp4",
+   "audio": 0,
+   "section": "行动呼吁",
+   "sub": "出租找房找琪琪代管安心又放心",
+   "title": "出租找房找琪琪"
+  }
+ ]
+}

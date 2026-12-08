@@ -1,0 +1,78 @@
+{
+ "name": "代管合约修缮上限",
+ "total": 37.5,
+ "segments": [
+  {
+   "n": 1,
+   "start": 0.0,
+   "end": 6.0,
+   "section": "钩子",
+   "type": "anim",
+   "src": "anim1.mp4",
+   "in": null,
+   "sub": "房子交给代管最容易漏掉的是这一条",
+   "title": "代管合约必看",
+   "hl": ""
+  },
+  {
+   "n": 2,
+   "start": 6.0,
+   "end": 12.0,
+   "section": "展开",
+   "type": "anim",
+   "src": "anim2.mp4",
+   "in": null,
+   "sub": "房客报修代管直接叫师傅来修",
+   "title": "代管合约必看",
+   "hl": ""
+  },
+  {
+   "n": 3,
+   "start": 12.0,
+   "end": 18.0,
+   "section": "展开",
+   "type": "anim",
+   "src": "anim3.mp4",
+   "in": null,
+   "sub": "月底一看帐单三万八你事前完全不知道",
+   "title": "代管合约必看",
+   "hl": ""
+  },
+  {
+   "n": 4,
+   "start": 18.0,
+   "end": 26.0,
+   "section": "高潮",
+   "type": "anim",
+   "src": "anim4.mp4",
+   "in": null,
+   "sub": "合约要写清楚五千元以下代管直接修超过要先问房东",
+   "title": "修缮金额上限",
+   "hl": ""
+  },
+  {
+   "n": 5,
+   "start": 26.0,
+   "end": 32.0,
+   "section": "高潮",
+   "type": "anim",
+   "src": "anim5.mp4",
+   "in": null,
+   "sub": "超过上限附上报价和照片你同意才动工",
+   "title": "修缮金额上限",
+   "hl": ""
+  },
+  {
+   "n": 6,
+   "start": 32.0,
+   "end": 37.5,
+   "section": "行动呼吁",
+   "type": "anim",
+   "src": "anim6.mp4",
+   "in": null,
+   "sub": "出租找房找琪琪代管安心又放心",
+   "title": "出租找房找琪琪",
+   "hl": ""
+  }
+ ]
+}
